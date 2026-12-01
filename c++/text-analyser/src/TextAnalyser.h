@@ -34,7 +34,7 @@ class TextAnalyser {
         double getAverageWordLength() const;
 
         // return how frequently each word occurs
-        std::unordered_map<std::string, int> getWordFreq() const;
+        const std::unordered_map<std::string, int>& getWordFreq() const;
 
     private: 
         // internal state is hidden here can't be touched

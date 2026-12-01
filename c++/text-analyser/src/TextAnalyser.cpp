@@ -35,6 +35,7 @@ TextAnalyser::TextAnalyserStatus TextAnalyser::readFileAndAnalyse(const std::str
                 // now check is it alphabetical character or not and if the current word is active of not
 
                 if (std::isalpha(c)) {
+                    c = std::tolower(c);
                     //add to current word
                     currentWord.push_back(c);
                 } else {
@@ -70,6 +71,6 @@ double TextAnalyser::getAverageWordLength() const {
     return double(wordLenTotal) / double(wordCount); 
 }
 
-std::unordered_map<std::string, int> TextAnalyser::getWordFreq() const {
+const std::unordered_map<std::string, int>& TextAnalyser::getWordFreq() const {
     return wordFreq;
 }
