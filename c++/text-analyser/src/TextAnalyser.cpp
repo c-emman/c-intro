@@ -35,7 +35,7 @@ TextAnalyser::TextAnalyserStatus TextAnalyser::readFileAndAnalyse(const std::str
                 // now check is it alphabetical character or not and if the current word is active of not
 
                 if (std::isalpha(c)) {
-                    c = std::tolower(c);
+                    c = char(std::tolower(c));
                     //add to current word
                     currentWord.push_back(c);
                 } else {
@@ -46,19 +46,21 @@ TextAnalyser::TextAnalyserStatus TextAnalyser::readFileAndAnalyse(const std::str
         }
         processCharWord();
     }
-    ReadFileContents.close();
+
+    computeTop5Words();
+
     return TextAnalyser::OK;
 };
 
-int TextAnalyser::getLineCount() const {
+std::size_t TextAnalyser::getLineCount() const {
     return lineCount;
 }
 
-int TextAnalyser::getCharCount() const {
+std::size_t TextAnalyser::getCharCount() const {
     return charCount;
 }
 
-int TextAnalyser::getWordCount() const {
+std::size_t TextAnalyser::getWordCount() const {
     return wordCount;
 }
 
@@ -71,6 +73,10 @@ double TextAnalyser::getAverageWordLength() const {
     return double(wordLenTotal) / double(wordCount); 
 }
 
-const std::unordered_map<std::string, int>& TextAnalyser::getWordFreq() const {
+const std::unordered_map<std::string, std::size_t>& TextAnalyser::getWordFreq() const {
     return wordFreq;
+}
+
+const std::vector<TextAnalyser::WordStats>& TextAnalyser::getTop5Words() const {
+    return top5Words;
 }

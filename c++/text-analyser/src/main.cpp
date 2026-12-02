@@ -26,17 +26,22 @@ int main(void) {
     }
 
     std::cout << "File stats ::::: \n";
-    std::cout << "Line count: " + std::to_string(textAnalyser.getLineCount()) + "\n";
-    std::cout << "Word count: " + std::to_string(textAnalyser.getWordCount()) + "\n";
-    std::cout << "Character count: " + std::to_string(textAnalyser.getCharCount()) + "\n";
+    std::cout << "Line count: " << textAnalyser.getLineCount() << "\n";
+    std::cout << "Word count: " << textAnalyser.getWordCount() <<  "\n";
+    std::cout << "Character count: " << textAnalyser.getCharCount() << "\n";
     std::cout << "Longest word: " + textAnalyser.getLongestWord() + "\n";
-    std::cout << "Average word length " + std::to_string(textAnalyser.getAverageWordLength()) + "\n";
+    std::cout << "Average word length " << textAnalyser.getAverageWordLength() << "\n";
+    std::cout << "Top 5 occuring words \n";
+
+    for (auto const& i : textAnalyser.getTop5Words()) {
+        std::cout << i.word << " : " << i.count << std::endl;
+    }
+
     std::cout << "How often each word appears \n";
 
     for (auto const& i : textAnalyser.getWordFreq()) {
-        std::cout << i.first << " : " << std::to_string(i.second) << std::endl;
+        std::cout << i.first << " : " << i.second << std::endl;
     }
-
 
     return 0;
 }
