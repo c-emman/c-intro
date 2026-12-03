@@ -1,0 +1,11 @@
+# CMake
+build/
+CMakeUserPresets.json
+
+# Compiled programs and objects
+*.o
+*.a
+*.out
+a.out
+c++/text-analyser/analyser
+c++/text-analyser/test_analyser

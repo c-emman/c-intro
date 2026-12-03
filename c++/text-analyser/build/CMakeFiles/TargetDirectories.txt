@@ -1,6 +1,0 @@
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/text_analyser_lib.dir
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/analyser.dir
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/test_analyser.dir
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/test.dir
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/edit_cache.dir
-/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/CMakeFiles/rebuild_cache.dir
