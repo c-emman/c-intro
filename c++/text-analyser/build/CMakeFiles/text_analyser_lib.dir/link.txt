@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtext_analyser_lib.a CMakeFiles/text_analyser_lib.dir/src/TextAnalyser.cpp.o
+/usr/bin/ranlib libtext_analyser_lib.a

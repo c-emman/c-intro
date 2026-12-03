@@ -1,0 +1,19 @@
+Start testing: Dec 03 18:00 GMT
+----------------------------------------------------------
+1/1 Testing: analyser_tests
+1/1 Test: analyser_tests
+Command: "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build/test_analyser"
+Directory: /Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser
+"analyser_tests" start time: Dec 03 18:00 GMT
+Output:
+----------------------------------------------------------
+All test Pass. 
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"analyser_tests" end time: Dec 03 18:00 GMT
+"analyser_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 18:00 GMT

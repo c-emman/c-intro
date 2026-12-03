@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build",
+  "command": "/usr/bin/c++  -I/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src -std=c++17 -arch arm64 -Wall -Wextra -o CMakeFiles/text_analyser_lib.dir/src/TextAnalyser.cpp.o -c /Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src/TextAnalyser.cpp",
+  "file": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src/TextAnalyser.cpp",
+  "output": "CMakeFiles/text_analyser_lib.dir/src/TextAnalyser.cpp.o"
+},
+{
+  "directory": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build",
+  "command": "/usr/bin/c++  -I/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src -std=c++17 -arch arm64 -o CMakeFiles/analyser.dir/src/main.cpp.o -c /Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src/main.cpp",
+  "file": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src/main.cpp",
+  "output": "CMakeFiles/analyser.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/build",
+  "command": "/usr/bin/c++  -I/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/src -std=c++17 -arch arm64 -UNDEBUG -o CMakeFiles/test_analyser.dir/tests/test_analyser.cpp.o -c /Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/tests/test_analyser.cpp",
+  "file": "/Users/christianemmanuel/Documents/myDocs/c-intro/c++/text-analyser/tests/test_analyser.cpp",
+  "output": "CMakeFiles/test_analyser.dir/tests/test_analyser.cpp.o"
+}
+]

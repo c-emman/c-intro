@@ -21,6 +21,10 @@ class TextAnalyser {
         struct WordStats {
             std::string word;
             std::size_t count;
+
+            bool operator==(const WordStats& other) const {
+                return word == other.word && count == other.count;
+            }
         };
 
         // function to read a files contents, analyses and returns the file stats
@@ -103,13 +107,12 @@ class TextAnalyser {
             // partially sort the list so the first 5 terms are largest to smallest
             std::partial_sort(
                 top5Words.begin(), top5Words.begin() + mid, top5Words.end(), 
-                [](const auto& a, const auto& b) { if (a.count == b.count){return a.word < b.word;} else return a.count > b.count; }
+                [](const WordStats& a, const WordStats& b) { if (a.count == b.count){return a.word < b.word;} else return a.count > b.count; }
             );
 
             if (top5Words.size() > 5) {
                 top5Words.resize(5);
             }
-            
         }
 };
 
